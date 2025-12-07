@@ -1,0 +1,33 @@
+{
+    "es":"Español",
+    "language":"Español: 🇪🇸",
+    "start":"bienvenido usuario ",
+    "select":"selecciona el lenguaje",
+    "selection":"seleccionaste el lenguaje: Español",
+    "instruction":"escribe el nombre de la cancion",
+    "select song": "elige la cancion",
+    "btn":{
+        "find-song":"buscar cancion",
+        "random":"cancion aleatoria",
+        "cancel":"cancelar"
+    },
+    "commands":{
+        "description":"comandos",
+        "help":"enseña todos los comandos",
+        "search":"busca la cancion por la letra, el titulo o un link",
+        "language":"cambia de idioma",
+        "download":"descargando"
+
+    },
+    "afterCommands":{
+        "loading": "cargando",
+        "finish download":"descarga finalizada",
+        "send":"enviado",
+        "wait":"Procesando…"
+    },
+    "errors":{
+        "empty": "dejaste el parametro vacio escribe /search (nombre o url)",
+        "not found":"w(ﾟДﾟ)w no se encontro nada en yotube. w(ﾟДﾟ)w",
+        "context error": "disculpa hubo un error interno en el servidor :c"
+    }
+}

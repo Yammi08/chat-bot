@@ -1,0 +1,32 @@
+{
+    "en": "English",
+    "language": "English: 🇺🇸",
+    "start": "welcome user ",
+    "select": "select the language",
+    "selection": "you selected the language: English",
+    "instruction": "type the name of the song",
+    "select song": "choose the song",
+    "btn": {
+        "find-song": "find song",
+        "random": "random song",
+        "cancel": "cancel"
+    },
+    "commands": {
+        "description": "commands",
+        "help": "show all commands",
+        "search": "search the song by lyrics, title, or a link",
+        "language": "change language",
+        "download": "downloading"
+    },
+    "afterCommands": {
+        "loading": "loading",
+        "finish download": "download finished",
+        "send": "sent",
+        "wait": "Processing…"
+    },
+    "errors": {
+        "empty": "you left the parameter empty, type /search (name or url)",
+        "not found": "w(ﾟДﾟ)w nothing was found on YouTube. w(ﾟДﾟ)w",
+        "context error": "sorry, there was an internal server error :c"
+    }
+}
